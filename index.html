@@ -121,7 +121,7 @@ const form=document.getElementById('responseForm');
 form.addEventListener('submit',async e=>{
  e.preventDefault();const status=document.getElementById('submitStatus');const data=Object.fromEntries(new FormData(form).entries());
  data.submittedAt=new Date().toISOString();status.textContent='Sending your answers…';
- const endpoint=window.RESPONSE_ENDPOINT||'';
+ const endpoint='https://script.google.com/macros/s/AKfycbwAtHtBf7XcCaOgW4A8MyyPuFF3eyeARtJc96xHPqbu65gr4HQwHArR6KAgRlPcv2_6/exec';
  if(!endpoint){localStorage.setItem('crisilu_response_draft',JSON.stringify(data));status.textContent='This page is not connected to its response inbox yet. Your answers are saved on this device for now. Please tell the person who shared this page so they can connect the inbox.';return;}
  try{await fetch(endpoint,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(data)});status.textContent='Thank you, Crisilu. Your answers have been sent. ❤️';form.reset();}
  catch(err){localStorage.setItem('crisilu_response_draft',JSON.stringify(data));status.textContent='Could not send right now. Your answers are saved on this device; please try again later.';}
