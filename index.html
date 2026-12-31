@@ -3,57 +3,126 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="theme-color" content="#101610">
-  <meta name="description" content="A little world made from the moments of 2026.">
+  <meta name="theme-color" content="#101b14">
+  <meta name="description" content="A little world made for Crisilu — the moments, memories and questions of 2026.">
   <title>The World Between the Moments — for Crisilu</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="sky" aria-hidden="true"><canvas id="stars"></canvas><div class="aurora"></div></div>
+  <div class="grain" aria-hidden="true"></div>
   <header class="topbar">
-    <a class="wordmark" href="#" id="homeMark"><span class="sigil">✦</span><span>THE WORLD BETWEEN THE MOMENTS</span></a>
-    <div class="top-actions"><span id="fragmentCount" class="counter">0 FRAGMENTS</span><button id="soundToggle" class="tiny-btn" aria-label="Sound controls">♫ SOUND</button></div>
+    <a class="brand" href="#home" data-go="home"><span class="brand-star">✦</span> THE WORLD BETWEEN THE MOMENTS</a>
+    <div class="top-actions">
+      <button class="quiet-btn" id="soundToggle" type="button" aria-pressed="false">♫ <span>Sound</span></button>
+      <button class="quiet-btn" id="saveStatus" type="button" title="Your progress is saved on this device">● <span>Saved here</span></button>
+    </div>
   </header>
-  <main id="app">
-    <section id="welcome" class="screen welcome active">
-      <div class="welcome-card glass">
-        <div class="eyebrow">A LITTLE WORLD · MADE FOR ONE PERSON</div>
-        <div class="welcome-orb"><span>✧</span><i></i></div>
-        <p class="eyebrow">CRISILU · 2026</p>
-        <h1>The world<br>between the <em>moments.</em></h1>
-        <p class="lead">Not every important thing arrives with a grand entrance. Some of the best things begin in an ordinary room, on an ordinary day.</p>
-        <button class="primary" id="enterWorld">Step inside <span>↗</span></button>
-        <p class="fine">Best experienced with sound on · headphones optional</p>
+
+  <main>
+    <section class="screen active" id="home">
+      <div class="hero-wrap">
+        <div class="eyebrow"><span>AN ARCHIVE OF LITTLE THINGS</span><span>2026 · FOR CRISILU</span></div>
+        <div class="hero-card">
+          <p class="date-line">SEPTEMBER 7, 2026&nbsp; · &nbsp;B.ARCH AUDITORIUM</p>
+          <h1>Before we knew<br><em>anything.</em></h1>
+          <p class="hero-copy">Somewhere in a university auditorium, Table 6, there was a third seat to the left of mine. I didn't know then that this ordinary day would become the beginning of a story I would treasure.</p>
+          <div class="hero-actions">
+            <button class="gold-btn" data-go="beginning">Find the seat <span>↗</span></button>
+            <button class="outline-btn" data-go="map">Wander a little</button>
+          </div>
+          <div class="seat-grid" aria-label="Table 6 seat puzzle">
+            <button class="seat" data-seat="1" aria-label="Seat 1">·</button><button class="seat" data-seat="2" aria-label="Seat 2">·</button><button class="seat" data-seat="3" aria-label="Seat 3">·</button><button class="seat" data-seat="4" aria-label="Seat 4">·</button><button class="seat" data-seat="5" aria-label="Seat 5">·</button><button class="seat" data-seat="6" aria-label="Seat 6">·</button><button class="seat" data-seat="7" aria-label="Seat 7">·</button>
+            <button class="seat" data-seat="8" aria-label="Seat 8">·</button><button class="seat" data-seat="9" aria-label="Seat 9">·</button><button class="seat" data-seat="10" aria-label="Seat 10">·</button><button class="seat target" data-seat="11" aria-label="The third seat to the left">✦</button><button class="seat" data-seat="12" aria-label="Seat 12">·</button><button class="seat" data-seat="13" aria-label="Seat 13">·</button><button class="seat" data-seat="14" aria-label="Seat 14">·</button>
+            <button class="seat" data-seat="15" aria-label="Seat 15">·</button><button class="seat" data-seat="16" aria-label="Seat 16">·</button><button class="seat" data-seat="17" aria-label="Seat 17">·</button><button class="seat" data-seat="18" aria-label="Seat 18">·</button><button class="seat" data-seat="19" aria-label="Seat 19">·</button><button class="seat" data-seat="20" aria-label="Seat 20">·</button><button class="seat" data-seat="21" aria-label="Seat 21">·</button>
+          </div>
+          <p class="seat-hint" id="seatHint">A tiny memory is hiding in the seats. Find the glowing one.</p>
+        </div>
+        <div class="hero-foot"><span>SCROLL LESS. EXPLORE MORE.</span><span>✧ &nbsp; A WORLD IN SEVEN FRAGMENTS</span></div>
       </div>
     </section>
 
-    <section id="mapScreen" class="screen map-screen">
-      <div class="map-heading"><div><p class="eyebrow">YOUR LITTLE WORLD</p><h2>Where shall we <em>wander?</em></h2></div><button class="text-btn" id="mapHelp">How to explore ?</button></div>
-      <div class="world-map" id="worldMap" aria-label="Interactive world map">
-        <div class="map-stars"></div><svg class="paths" viewBox="0 0 900 560" preserveAspectRatio="none" aria-hidden="true"><path d="M110 390 C190 300 200 180 350 180 S510 310 610 230 S760 120 810 330" /><path d="M350 180 C400 80 570 80 610 230 S690 420 810 330" /></svg>
-        <div class="map-center"><div class="center-glyph">✦</div><span>OUR LITTLE<br>UNIVERSE</span></div>
-        <button class="island island-a" data-world="beginning"><span class="island-icon">⌂</span><b>The Beginning</b><small>TABLE 06</small></button>
-        <button class="island island-b" data-world="garden"><span class="island-icon">❀</span><b>Memory Garden</b><small>PORTRAITS & MOMENTS</small></button>
-        <button class="island island-c" data-world="chaos"><span class="island-icon">✣</span><b>Chaos District</b><small>GAMES & NONSENSE</small></button>
-        <button class="island island-d" data-world="stars"><span class="island-icon">☾</span><b>Observatory</b><small>QUESTIONS & CONSTELLATIONS</small></button>
-        <button class="island island-e" data-world="theatre"><span class="island-icon">▣</span><b>Memory Theatre</b><small>REWIND THE YEAR</small></button>
-        <button class="island island-f" data-world="attic"><span class="island-icon">⌑</span><b>Secret Attic</b><small>ODD LITTLE THINGS</small></button>
-        <button class="island island-g" data-world="finale"><span class="island-icon">♡</span><b>The Last Room</b><small>A LETTER FOR YOU</small></button>
+    <section class="screen" id="map">
+      <div class="section-heading"><p class="eyebrow">CHOOSE YOUR WAY THROUGH</p><h2>A little world,<br><em>made of moments.</em></h2><p>Nothing here needs to be explored in order. Follow whichever little light catches your eye.</p></div>
+      <div class="world-grid">
+        <button class="world-card" data-go="beginning"><span class="world-no">01 / ORIGIN</span><span class="world-symbol">⌂</span><strong>The Beginning</strong><small>Table 6, and the first page.</small><b>Enter ↗</b></button>
+        <button class="world-card" data-go="garden"><span class="world-no">02 / MEMORIES</span><span class="world-symbol">✿</span><strong>Memory Garden</strong><small>Little moments that stayed.</small><b>Enter ↗</b></button>
+        <button class="world-card" data-go="chaos"><span class="world-no">03 / PLAY</span><span class="world-symbol">☻</span><strong>Chaos District</strong><small>Games, awards and nonsense.</small><b>Enter ↗</b></button>
+        <button class="world-card" data-go="observatory"><span class="world-no">04 / QUESTIONS</span><span class="world-symbol">✧</span><strong>The Observatory</strong><small>18 things I'd love to ask.</small><b>Enter ↗</b></button>
+        <button class="world-card" data-go="theatre"><span class="world-no">05 / SOUNDTRACK</span><span class="world-symbol">♫</span><strong>Memory Theatre</strong><small>A song and a little pause.</small><b>Enter ↗</b></button>
+        <button class="world-card" data-go="attic"><span class="world-no">06 / PHOTOS</span><span class="world-symbol">▧</span><strong>Secret Attic</strong><small>Photographs and tiny notes.</small><b>Enter ↗</b></button>
+        <button class="world-card last-world" data-go="lastroom"><span class="world-no">07 / THE END?</span><span class="world-symbol">♡</span><strong>The Last Room</strong><small>A letter, waiting quietly.</small><b>Enter ↗</b></button>
       </div>
-      <div class="map-footer"><span id="mapHint">Wander freely. Some secrets are hidden in plain sight.</span><span class="fine">Tap an island to visit</span></div>
     </section>
 
-    <section id="worldScreen" class="screen world-screen">
-      <div class="world-top"><button class="back-btn" id="backMap">← WORLD MAP</button><span class="eyebrow" id="worldKicker"></span></div>
-      <div id="worldContent" class="world-content"></div>
+    <section class="screen" id="beginning">
+      <button class="back-link" data-go="map">← Back to the world map</button>
+      <div class="story-layout">
+        <div><p class="eyebrow">CHAPTER 01 · THE BEGINNING</p><h2>One ordinary<br><em>September day.</em></h2><p class="lead">September 7, 2026. B.Arch auditorium. Table 6. The third seat to my left.</p><p>I couldn't have known what would grow from such a small beginning. That's the funny thing about the moments that matter: they rarely announce themselves.</p><div class="quote-card"><span>✦</span><blockquote>Table 6. There you were.</blockquote><small>September 7 · The first little miracle</small></div></div>
+        <div class="polaroid tilt"><div class="photo-placeholder"><span>TABLE 6</span><b>✧</b><small>the beginning</small></div><p>Some beginnings are quiet.</p></div>
+      </div>
+      <div class="memory-note"><span>AN UNIMPORTANT DETAIL THAT BECAME IMPORTANT</span><p>The third seat to the left. I remember.</p></div>
+    </section>
+
+    <section class="screen" id="garden">
+      <button class="back-link" data-go="map">← Back to the world map</button>
+      <p class="eyebrow">CHAPTER 02 · MEMORY GARDEN</p><h2>Little things<br><em>that stayed.</em></h2>
+      <div class="timeline">
+        <article class="timeline-item"><span class="timeline-date">SEPTEMBER 07 · 2026</span><div><h3>The first page</h3><p>B.Arch auditorium. Table 6. The third seat to my left. I didn't know it then, but this was where our story started.</p></div></article>
+        <article class="timeline-item"><span class="timeline-date">OCTOBER 30 · AROUND 10–11</span><div><h3>The day you took my words away</h3><p>I still remember that video call. You showed me your half saree, and I swear, for a moment I forgot what to say. I was just sitting there with my mouth open, completely amazed. I felt so lucky that you chose to show me first. You looked so beautiful, and your cuteness was impossible to ignore. I wish you could see yourself through my eyes, even for a moment.</p><small class="gold-note">You might not see it, but I do.</small></div></article>
+        <article class="timeline-item"><span class="timeline-date">NOVEMBER · 2026</span><div><h3>The first side hug</h3><p>You initiated it. That oversized, loose sweatshirt is still part of the memory. I don't remember the exact date, but I remember the feeling.</p></div></article>
+        <article class="timeline-item"><span class="timeline-date">NOVEMBER 25 · 2026</span><div><h3>A proper hug</h3><p>Lumbini Park. This time, I took the first step. A little moment I know I'll keep.</p></div></article>
+        <article class="timeline-item"><span class="timeline-date">DECEMBER 13 · 2026</span><div><h3>The legendary mall day</h3><p>Every single store. Somehow. So much laughter, so much fun, and a little more closeness by the end of it.</p></div></article>
+      </div>
+      <div class="garden-prompt"><span>YOUR TURN</span><h3>Which memory would you plant here?</h3><textarea id="gardenMemory" placeholder="A moment, a tiny detail, anything..."></textarea><button class="gold-btn" id="saveGardenMemory">Plant this memory ↗</button><p id="gardenFeedback" class="feedback"></p><div id="plantedMemories" class="planted-list"></div></div>
+    </section>
+
+    <section class="screen" id="chaos">
+      <button class="back-link" data-go="map">← Back to the world map</button>
+      <p class="eyebrow">CHAPTER 03 · CHAOS DISTRICT</p><h2>Serious business.<br><em>Not really.</em></h2>
+      <div class="game-grid">
+        <article class="game-card"><span class="game-icon">⌁</span><p class="eyebrow">MINI GAME 01</p><h3>Memory detective</h3><p>Which day did we visit every single store in the mall?</p><div class="choice-list" id="detectiveChoices"><button data-answer="wrong">November 25</button><button data-answer="correct">December 13</button><button data-answer="wrong">September 7</button></div><p class="feedback" id="detectiveFeedback"></p></article>
+        <article class="game-card"><span class="game-icon">✦</span><p class="eyebrow">MINI GAME 02</p><h3>Friendship awards</h3><p>Pick the title that deserves to be yours. No appeals committee.</p><select id="awardSelect"><option value="">Choose your award...</option><option>CEO of overthinking</option><option>Professional troublemaker</option><option>Human sunshine</option><option>Best listener</option><option>Secret softie</option><option>Most unpredictable</option><option>Most likely to make me laugh</option></select><button class="gold-btn" id="saveAward">Claim the crown ↗</button><p class="feedback" id="awardFeedback"></p></article>
+        <article class="game-card"><span class="game-icon">♡</span><p class="eyebrow">MINI GAME 03</p><h3>This or that?</h3><p>Choose quickly. Overthinking is not allowed (for once).</p><div id="thisOrThat"><div class="this-pair"><span>Soft</span><b>OR</b><span>Arm Length</span></div><div class="this-pair"><span>Hug</span><b>OR</b><span>Tease</span></div><div class="this-pair"><span>Mall day</span><b>OR</b><span>University day</span></div><div class="this-pair"><span>Serious talk</span><b>OR</b><span>Absolute nonsense</span></div></div><button class="gold-btn" id="saveChoices">Save my choices ↗</button><p class="feedback" id="choicesFeedback"></p></article>
+      </div>
+    </section>
+
+    <section class="screen" id="observatory">
+      <button class="back-link" data-go="map">← Back to the world map</button>
+      <p class="eyebrow">CHAPTER 04 · THE OBSERVATORY</p><h2>Things I wonder<br><em>about you.</em></h2><p class="section-intro">No right answers. Skip anything you don't feel like answering. Your words matter more than perfect answers.</p>
+      <div class="question-progress"><div><span id="questionCount">QUESTION 01 OF 18</span><span id="questionPercent">0% complete</span></div><div class="progress-track"><span id="questionBar"></span></div></div>
+      <article class="question-card"><p class="eyebrow" id="questionChapter">HOW IT STARTED</p><h3 id="questionText">What was your first impression of me?</h3><div id="questionInput"></div><div class="question-controls"><button class="outline-btn" id="prevQuestion">← Previous</button><button class="gold-btn" id="nextQuestion">Save & next →</button></div><p class="feedback" id="questionFeedback"></p></article>
+      <div class="question-jump" id="questionDots"></div>
+    </section>
+
+    <section class="screen" id="theatre">
+      <button class="back-link" data-go="map">← Back to the world map</button>
+      <p class="eyebrow">CHAPTER 05 · MEMORY THEATRE</p><h2>One song.<br><em>A thousand feelings.</em></h2>
+      <div class="music-card"><div class="record"><span>♫</span></div><div><p class="eyebrow">THE LITTLE SOUNDTRACK</p><h3>What Makes You Beautiful</h3><p>One Direction</p><a class="gold-link" href="https://www.youtube.com/results?search_query=One+Direction+What+Makes+You+Beautiful" target="_blank" rel="noopener">Find the song on YouTube ↗</a></div></div>
+      <div class="garden-prompt"><span>A LITTLE QUESTION</span><h3>Does this song remind you of us?</h3><div class="choice-list" id="songChoices"><button>Yes, absolutely ♡</button><button>A little bit</button><button>Not really, but I like it</button><button>I'll tell you why...</button></div><textarea id="songNote" placeholder="Tell me what you think (optional)..."></textarea><button class="gold-btn" id="saveSong">Save my answer ↗</button><p class="feedback" id="songFeedback"></p></div>
+    </section>
+
+    <section class="screen" id="attic">
+      <button class="back-link" data-go="map">← Back to the world map</button>
+      <p class="eyebrow">CHAPTER 06 · SECRET ATTIC</p><h2>Keep the little<br><em>proofs of life.</em></h2><p class="section-intro">Add photos from your device. They stay in this browser on this device; choose smaller images if possible.</p>
+      <div class="upload-panel"><label class="upload-label" for="photoInput"><span>＋</span><strong>Add photographs</strong><small>Choose one or more images from your phone</small></label><input id="photoInput" type="file" accept="image/*" multiple><p class="feedback" id="photoFeedback"></p></div>
+      <div class="photo-grid" id="photoGrid"><div class="photo-empty">Your little gallery is waiting for its photographs.</div></div>
+      <div class="memory-note"><span>THE FEATURED MEMORY · OCTOBER 30</span><p>“You might not see it, but I do.”</p></div>
+    </section>
+
+    <section class="screen" id="lastroom">
+      <button class="back-link" data-go="map">← Back to the world map</button>
+      <p class="eyebrow">THE LAST ROOM · NOT REALLY AN ENDING</p><h2>A letter, kept<br><em>for you.</em></h2>
+      <div class="envelope-wrap"><button class="envelope" id="openLetter" aria-label="Open the letter"><span class="envelope-flap"></span><span class="envelope-heart">♡</span><span class="envelope-label">FOR CRISILU</span></button><p>Tap the envelope when you're ready.</p></div>
+      <article class="letter hidden" id="letterContent"><p class="eyebrow">A NOTE FROM ME TO YOU</p><h3>Dear Crisilu,</h3><p>I hope you never feel that you have to become someone else to be appreciated. You deserve to be comfortable in your own skin, to laugh loudly, to have quiet days, to change your mind, and to take up space without apologising for it.</p><p>I hope life is gentle with you, but I also hope it gives you the courage to chase every big thing you want. When things get difficult, I hope you remember that you don't have to carry everything alone.</p><p>Thank you for letting me know you, in all the little ways. I don't want to take that for granted. I want our friendship to keep growing with honesty, trust, patience and plenty of ridiculous moments.</p><p>Whatever the future looks like, I hope you keep finding reasons to smile — and I hope some of those reasons are the memories we make together.</p><p>I'm glad you're in my life. Keep being wonderfully, unmistakably you. ❤️</p><p class="letter-sign">Always cheering for you.</p><div class="letter-actions"><button class="outline-btn" id="closeLetter">Fold the letter</button><button class="gold-btn" id="finishWorld">Finish this little world ✦</button></div></article>
+      <div class="completion hidden" id="completion"><span>✦</span><p class="eyebrow">YOU MADE IT TO THE END</p><h2>Some moments<br><em>stay with us.</em></h2><p>Thank you for wandering through this little world. It was made with care, and every corner has a reason to be here.</p><button class="gold-btn" data-go="home">Begin again ↗</button></div>
     </section>
   </main>
 
-  <div class="modal-shade" id="modalShade" aria-hidden="true"><div class="modal glass" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" id="modalClose" aria-label="Close">×</button><p class="eyebrow" id="modalEyebrow">A LITTLE SECRET</p><h2 id="modalTitle"></h2><div id="modalBody"></div></div></div>
-  <div id="toast" class="toast" role="status"></div>
-  <input type="file" id="photoPicker" accept="image/*" multiple hidden>
-  <script type="module" src="app.js"></script>
-</body></html>
+  <footer class="footer"><span>MADE OF LITTLE THINGS · 2026</span><button id="exportData" type="button">Export my answers ↓</button><button id="resetData" type="button">Reset this device</button></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>

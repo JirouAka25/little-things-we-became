@@ -1,18 +1,29 @@
-# The World Between the Moments — Crisilu
+# The World Between the Moments — for Crisilu
 
-A mobile-first interactive memory world built as a static website.
+A mobile-first, interactive 2026 memory world made as a static website.
 
-## Run locally
-Open `index.html` in a modern browser, or use a local static server.
+## Publish on GitHub Pages
+Keep these files together in the repository root:
+- `index.html`
+- `styles.css`
+- `app.js`
+- `README.md`
 
-## Publish
-Upload `index.html`, `styles.css`, and `app.js` to the repository root. Keep all three filenames together. GitHub Pages can serve this static project directly.
+In GitHub: **Settings → Pages → Deploy from a branch → main → /(root) → Save**.
 
-## Current storage and privacy
-- Question answers, awards, and progress are saved in browser `localStorage`.
-- Photos are previewed and stored in the same browser's local storage. Large image collections can exceed browser storage limits; use smaller images.
-- Nothing is uploaded to a server. Do not assume the site owner can see visitor answers or photos.
-- The song is embedded from YouTube and requires the visitor to press play.
+## Included interactions
+- Seven explorable areas with in-page navigation.
+- Table 6 seat discovery.
+- Timeline and visitor-submitted memory notes.
+- Memory detective, friendship award and this-or-that activities.
+- 18-question journal with progress and saved answers.
+- Song prompt and YouTube search link.
+- Local photo gallery with captions and removal.
+- Animated-style envelope reveal and completion screen.
+- JSON export and local reset.
+
+## Privacy and storage
+This is a static GitHub Pages website. Answers, progress, captions and photos are saved in the visitor's browser `localStorage` on that device. They are **not sent to Google Sheets or any server**, and there is no owner dashboard or cross-device sync. Anyone who wants to keep a copy can use **Export my answers**. Photos are limited to about 1.8 MB each to reduce browser storage problems.
 
 ## Notes
-No backend credentials or private keys are included. A private owner dashboard and cross-device answer/photo storage require a separately configured backend (for example, Supabase) and access policies.
+The soundtrack link opens YouTube search results; playback is not embedded or autoplayed. The website uses Google Fonts when online and falls back to system fonts if they are unavailable.
