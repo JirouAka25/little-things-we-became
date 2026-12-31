@@ -2,129 +2,146 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#18382d">
-<title>The Little Things We Became — for Crisilu</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#102c25">
+<title>The Little Things We Became — Crisilu</title>
 <style>
-:root{--forest:#18382d;--forest2:#244b3c;--cream:#f5efdf;--paper:#fffaf0;--red:#8f3445;--gold:#c6a45b;--ink:#292923;--muted:#777367}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Arial,sans-serif;line-height:1.6}button,input,textarea,select{font:inherit}button{cursor:pointer}
-.serif,h1,h2,h3{font-family:Georgia,serif;font-weight:400}
-.hero{min-height:100svh;background:radial-gradient(ellipse at 50% 20%,#315846,var(--forest) 65%);color:var(--cream);display:flex;align-items:center;justify-content:center;text-align:center;padding:32px 22px;position:relative;overflow:hidden}
-.hero:before{content:"";position:absolute;inset:14px;border:1px solid #c6a45b55;pointer-events:none}
-.hero-inner{max-width:720px;position:relative}.eyebrow{letter-spacing:.22em;text-transform:uppercase;font-size:.72rem;color:#d9bd7c}.hero h1{font-size:clamp(2.8rem,12vw,5.7rem);line-height:1.02;margin:22px 0}.hero p{color:#e9e0ca}.gold{color:var(--gold)}.btn{border:1px solid var(--gold);background:var(--gold);color:#1d2c24;padding:12px 20px;border-radius:2px;font-weight:700;margin:8px 5px}.btn.ghost{background:transparent;color:var(--cream)}.wrap{width:min(820px,100%);margin:auto;padding:30px 20px 70px}.intro{font-family:Georgia,serif;font-size:1.25rem;text-align:center;margin:12px auto 42px;max-width:650px}.chapter{background:var(--paper);padding:24px 20px;margin:22px 0;border:1px solid #dfd4bc;box-shadow:0 8px 24px #392b160b}.chapter small{color:var(--red);letter-spacing:.16em;text-transform:uppercase}.chapter h2{font-size:2rem;margin:4px 0 18px;color:var(--forest)}.q{padding:15px 0;border-top:1px solid #e7dfcf}.q:first-of-type{border-top:0}.q label{display:block;font-weight:600;margin-bottom:8px}.q input[type=text],.q textarea,.q select{width:100%;padding:12px;border:1px solid #d4c9b4;background:#fffdf8;border-radius:2px}.q textarea{min-height:90px;resize:vertical}.options{display:grid;gap:8px}.options label{font-weight:400;display:flex;gap:9px;align-items:flex-start}.note{font-size:.88rem;color:var(--muted)}.memory{background:#eee3cc;padding:18px;margin:16px 0;transform:rotate(-.4deg)}.memory strong{color:var(--red)}.photo-placeholder{height:190px;background:linear-gradient(135deg,#d9c9a8,#eee5d3);display:grid;place-items:center;color:#71634b;border:7px solid white;box-shadow:0 3px 12px #0001;margin-bottom:10px;text-align:center;padding:12px}.timeline{border-left:1px solid var(--gold);margin:18px 0 18px 8px;padding-left:20px}.timeline div{margin:18px 0;position:relative}.timeline div:before{content:"";position:absolute;left:-25px;top:8px;width:9px;height:9px;border-radius:50%;background:var(--red)}.letter{background:var(--forest);color:var(--cream);padding:28px 22px;margin-top:28px}.letter h2{color:var(--gold)}.letter p{margin:0 0 14px}.footer{text-align:center;color:var(--muted);font-size:.8rem;padding:30px 0}.hidden{display:none!important}.pill{display:inline-block;border:1px solid #cdbf9e;border-radius:30px;padding:5px 12px;margin:4px;font-size:.9rem}.game{background:#f1e8d6;padding:18px;margin:16px 0}.feedback{font-weight:700;color:var(--forest);min-height:24px}.topline{height:4px;background:var(--gold);width:100%}
-@media(min-width:650px){.chapter{padding:32px 38px}.wrap{padding-top:48px}}
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Caveat:wght@500;600&display=swap');
+:root{--forest:#102c25;--forest2:#1d4939;--cream:#f6f0df;--paper:#fffaf0;--gold:#d4b46b;--wine:#84394a;--ink:#25251f;--muted:#bcb7a8;--line:#ffffff24}
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;font-family:'DM Sans',sans-serif;background:var(--forest);color:var(--cream)}button,input,textarea,select{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.scene{display:none;min-height:100svh;padding:26px 20px 100px;position:relative;overflow:hidden}.scene.active{display:flex;flex-direction:column;animation:arrive .55s ease both}@keyframes arrive{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.center{justify-content:center;align-items:center;text-align:center}.eyebrow{font-size:.68rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}h1,h2,h3{font-family:'Playfair Display',serif;font-weight:500}h1{font-size:clamp(3rem,13vw,6rem);line-height:1.02;margin:22px 0}h2{font-size:clamp(2rem,8vw,3.4rem);line-height:1.1;margin:10px 0 18px}p{line-height:1.7}.gold{color:var(--gold)}.script{font-family:'Caveat',cursive}.lead{font-family:'Playfair Display',serif;font-size:1.18rem;max-width:600px;color:#e8dfca}.frame{border:1px solid #d4b46b55;position:absolute;inset:13px;pointer-events:none}.glow{position:absolute;width:280px;height:280px;border-radius:50%;background:#d4b46b14;filter:blur(45px);pointer-events:none}.btn{border:1px solid var(--gold);background:var(--gold);color:#172b22;padding:14px 22px;border-radius:3px;font-weight:700;transition:.2s;box-shadow:0 8px 25px #0002}.btn:hover{transform:translateY(-2px)}.btn.ghost{background:transparent;color:var(--cream)}.btn.small{padding:9px 14px;font-size:.85rem}.btn.wine{background:var(--wine);border-color:var(--wine);color:white}.actions{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:24px}.dots{position:fixed;z-index:20;bottom:0;left:0;right:0;padding:12px 16px calc(12px + env(safe-area-inset-bottom));display:flex;justify-content:center;gap:9px;background:linear-gradient(transparent,#0b211c 38%);pointer-events:none}.dot{width:7px;height:7px;border-radius:50%;background:#ffffff45}.dot.on{background:var(--gold);box-shadow:0 0 10px var(--gold)}.nav{position:fixed;z-index:30;top:12px;right:14px;display:flex;gap:8px}.nav button{border:1px solid #ffffff30;background:#0c211cbb;color:var(--cream);border-radius:30px;padding:8px 12px;font-size:.76rem}
+.stars{position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(#e7d49a 1px,transparent 1px),radial-gradient(#fff 1px,transparent 1px);background-size:73px 73px,119px 119px;background-position:0 0,31px 49px;opacity:.2;animation:drift 30s linear infinite}@keyframes drift{to{background-position:200px 300px,-100px 150px}}
+.room{width:min(760px,100%);margin:auto;position:relative}.card{background:var(--paper);color:var(--ink);border-radius:4px;padding:22px;box-shadow:0 18px 50px #0003}.card p{color:#514d43}.roomhead{margin-bottom:24px}.roomhead .eyebrow{color:var(--gold)}.back{align-self:flex-start;background:none;border:0;color:var(--cream);padding:8px 0;margin-bottom:20px}.roomgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:24px}.door{min-height:145px;border:1px solid #d4b46b55;background:linear-gradient(145deg,#214c3a,#102b24);color:var(--cream);padding:17px;text-align:left;position:relative;overflow:hidden;transition:.25s}.door:after{content:'↗';position:absolute;right:14px;bottom:10px;color:var(--gold);font-size:1.3rem}.door:hover{transform:translateY(-4px);border-color:var(--gold)}.door b{display:block;font-family:'Playfair Display',serif;font-size:1.2rem;margin:10px 0 5px}.door span{font-size:1.5rem}.door small{color:#d8d0bd}.progress{height:3px;background:#ffffff22;margin:16px 0 22px}.progress i{display:block;height:100%;background:var(--gold);width:0;transition:.3s}
+.memorygrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.polaroid{background:#fffaf0;color:#29251e;padding:9px 9px 15px;box-shadow:0 12px 22px #0004;transform:rotate(var(--tilt));border:1px solid #ddd2bd;text-align:left}.polaroid .pic{height:125px;background:linear-gradient(135deg,#d9c9a8,#eee5d3);display:grid;place-items:center;color:#6b604d;text-align:center;font-size:.8rem;padding:10px}.polaroid strong{display:block;font-family:'Caveat',cursive;font-size:1.2rem;margin:8px 3px 0}.polaroid small{display:block;margin:0 3px;color:#776e5c}.memorydetail{margin-top:18px;min-height:100px;padding:18px;background:#fffaf0;color:#25251f;border-left:3px solid var(--gold);display:none}.memorydetail.show{display:block;animation:arrive .3s ease}
+.questionbox{background:var(--paper);color:var(--ink);padding:24px 20px;border-radius:4px;box-shadow:0 20px 50px #0003}.qnum{font-size:.7rem;letter-spacing:.2em;color:var(--wine);text-transform:uppercase}.qtitle{font-family:'Playfair Display',serif;font-size:clamp(1.55rem,6vw,2.4rem);line-height:1.25;margin:15px 0 22px}.answer{width:100%;border:1px solid #d8cfbd;background:white;color:#25251f;padding:13px;margin:5px 0;border-radius:3px}.answer[type=range]{padding:0;accent-color:var(--wine)}textarea.answer{min-height:130px;resize:vertical}.choices{display:grid;gap:9px}.choice{display:block;text-align:left;padding:13px 14px;border:1px solid #d7cdbb;background:#fffdf8;color:#302c25;border-radius:3px}.choice:has(input:checked){border-color:var(--wine);background:#f7e9e9}.choice input{accent-color:var(--wine);margin-right:8px}.qfoot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:18px}.qfoot span{font-size:.75rem;color:#7e786c}
+.gameboard{background:linear-gradient(145deg,#713448,#321d2b);padding:22px;border-radius:5px;box-shadow:0 18px 40px #0003}.gameboard h3{font-size:1.8rem;margin:4px 0}.gamebtn{background:#f7efdf;color:#30241f;border:0;padding:13px;border-radius:4px;text-align:left}.gamechoices{display:grid;gap:10px;margin:18px 0}.gamefeedback{min-height:30px;color:#f4d994;font-weight:600}.vinyl{width:190px;height:190px;border-radius:50%;margin:25px auto;background:repeating-radial-gradient(circle,#171717 0 4px,#252525 5px 8px);display:grid;place-items:center;box-shadow:0 10px 30px #0007}.vinyl:before{content:'';width:64px;height:64px;background:var(--gold);border-radius:50%;border:5px solid #30241c}.vinyl.spin{animation:spin 5s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.envelope{width:min(310px,85vw);height:205px;background:#e9d7ad;margin:30px auto;position:relative;box-shadow:0 15px 30px #0004;cursor:pointer;overflow:hidden}.envelope:before{content:'';position:absolute;inset:0;background:#d8c18e;clip-path:polygon(0 0,50% 58%,100% 0)}.seal{position:absolute;z-index:2;left:50%;top:55%;transform:translate(-50%,-50%);width:48px;height:48px;border-radius:50%;background:var(--wine);display:grid;place-items:center;color:white;font-size:1.2rem;box-shadow:0 3px 9px #0003}.envelope.open .seal{opacity:0;transition:.4s}.letterpaper{display:none;background:#fff8e9;color:#2c2921;padding:24px;text-align:left;box-shadow:0 12px 35px #0004;font-family:'Playfair Display',serif;line-height:1.7}.letterpaper.show{display:block;animation:arrive .7s ease}
+.secret{border:1px dashed var(--gold);padding:18px;margin:12px 0;text-align:center;background:#ffffff09}.secret button{background:none;border:0;color:var(--gold);font-size:1.4rem}.footer{font-size:.72rem;color:#b7b09f;text-align:center;margin-top:35px}
+@media(min-width:650px){.scene{padding:45px 30px 90px}.memorygrid{grid-template-columns:repeat(3,minmax(0,1fr))}.polaroid .pic{height:155px}.roomgrid{grid-template-columns:repeat(3,minmax(0,1fr))}.questionbox{padding:38px}.door{min-height:175px}}
+@media(max-width:360px){.roomgrid{grid-template-columns:1fr 1fr}.door{padding:12px;min-height:125px}.memorygrid{gap:9px}.polaroid .pic{height:105px}}
 </style>
 </head>
 <body>
-<section class="hero">
- <div class="hero-inner">
+<div class="nav"><button onclick="go('hub')">⌂ Rooms</button><button onclick="toggleMusic()" id="musicBtn">♫ Music off</button></div>
+<section class="scene active center" id="entrance">
+ <div class="stars"></div><div class="glow" style="top:10%;left:-90px"></div><div class="frame"></div>
+ <div class="room">
   <div class="eyebrow">An archive made for Crisilu · 2026</div>
-  <h1>The Little<br><span class="gold">Things</span> We Became</h1>
-  <p>Somewhere in a university. B.Arch. Auditorium. Table 6. The third seat to my left.</p>
+  <h1>The Little<br><span class="gold">Things</span> We<br>Became</h1>
+  <p class="lead">Somewhere in a university. B.Arch. Auditorium. Table 6. The third seat to my left.</p>
   <p>I didn't know it then, but someone sitting there would become one of my favourite parts of 2026.</p>
-  <button class="btn" onclick="document.getElementById('world').scrollIntoView({behavior:'smooth'})">Enter our little world →</button>
+  <div class="actions"><button class="btn" onclick="go('threshold')">Unlock the little world →</button></div>
+  <p class="script gold" style="font-size:1.4rem">A small universe, made for one person.</p>
  </div>
 </section>
-<main id="world" class="wrap">
- <p class="intro">A little collection of questions, memories, silly things and moments I never want to forget. Take your time. Skip anything you don't feel like answering. ❤️</p>
- <div class="memory"><strong>A tiny note before we begin</strong><br>This is made for you, Crisilu. Your answers will be sent to me when you submit them. Nothing is anonymous, and you can skip any question.</div>
- <form id="responseForm">
- <section class="chapter"><small>Chapter 01</small><h2>How it started</h2>
-  <div class="q"><label>1. What was your first impression of me?</label><textarea name="q1" placeholder="Tell me honestly..."></textarea></div>
-  <div class="q"><label>2. Did you expect us to become this close?</label><div class="options"><label><input type="radio" name="q2" value="Absolutely not 😂"> Absolutely not 😂</label><label><input type="radio" name="q2" value="Maybe a little"> Maybe a little</label><label><input type="radio" name="q2" value="I had a feeling"> I had a feeling</label><label><input type="radio" name="q2" value="Never expected this, but I'm glad it happened"> Never expected this, but I'm glad it happened</label></div></div>
-  <div class="q"><label>3. What's something about me that surprised you?</label><textarea name="q3"></textarea></div>
-  <div class="game"><strong>The Table 6 test</strong><p>Where did our story begin?</p><div class="options"><label><input type="radio" name="game1" value="Cafeteria"> Cafeteria</label><label><input type="radio" name="game1" value="Auditorium, Table 6"> Auditorium, Table 6</label><label><input type="radio" name="game1" value="Library"> Library</label></div><p class="feedback" id="g1"></p></div>
- </section>
- <section class="chapter"><small>Chapter 02</small><h2>The memory lane</h2>
-  <div class="q"><label>4. What's your favourite memory of us?</label><textarea name="q4"></textarea></div>
-  <div class="q"><label>5. Which moment made you laugh the hardest?</label><textarea name="q5"></textarea></div>
-  <div class="q"><label>6. What's a small thing I did that you still remember?</label><textarea name="q6"></textarea></div>
-  <div class="q"><label>7. If you could relive one day or moment, which would it be?</label><textarea name="q7"></textarea></div>
-  <div class="game"><strong>Memory detective</strong><p>Which one is a real memory?</p><div class="options"><label><input type="radio" name="game2" value="We visited every store at the mall"> We visited every store at the mall</label><label><input type="radio" name="game2" value="We went skydiving"> We went skydiving</label><label><input type="radio" name="game2" value="We got lost in a forest"> We got lost in a forest</label></div><p class="feedback" id="g2"></p></div>
- </section>
- <section class="chapter"><small>Chapter 03</small><h2>Through your eyes</h2>
-  <div class="q"><label>8. Describe me in three words.</label><input name="q8" type="text"></div>
-  <div class="q"><label>9. What's my best quality?</label><textarea name="q9"></textarea></div>
-  <div class="q"><label>10. What's one thing I should improve about myself?</label><textarea name="q10"></textarea></div>
-  <div class="q"><label>11. What's something about myself that you think I don't realise?</label><textarea name="q11"></textarea></div>
- </section>
- <section class="chapter"><small>Chapter 04</small><h2>Our little connection</h2>
-  <div class="q"><label>12. How would you describe our connection?</label><div class="options"><label><input type="radio" name="q12" value="Partners in crime"> Partners in crime</label><label><input type="radio" name="q12" value="Comfort person"> Comfort person</label><label><input type="radio" name="q12" value="Chaos duo"> Chaos duo</label><label><input type="radio" name="q12" value="Unexpectedly important people"> Unexpectedly important people</label><label><input type="radio" name="q12" value="Something I can't quite describe"> Something I can't quite describe</label></div></div>
-  <div class="q"><label>13. How comfortable do you feel being yourself around me? <span id="comfortVal">5</span>/10</label><input type="range" min="1" max="10" value="5" name="q13" id="comfort" style="width:100%"></div>
-  <div class="q"><label>14. What would you miss most about having me around?</label><textarea name="q14"></textarea></div>
-  <div class="game"><strong>Friendship awards</strong><p>Pick one title that fits me best:</p><select name="game3"><option value="">Choose one</option><option>CEO of overthinking</option><option>Professional troublemaker</option><option>Human sunshine</option><option>Most dramatic person alive</option><option>Best listener</option><option>Secret softie</option><option>Most unpredictable</option><option>Most likely to make me laugh</option></select></div>
- </section>
- <section class="chapter"><small>Chapter 05</small><h2>Things left unsaid</h2><p class="note">Only answer what you're comfortable sharing. Skipping is completely okay.</p>
-  <div class="q"><label>15. Is there something you've wanted to tell me but never did?</label><textarea name="q15"></textarea></div>
-  <div class="q"><label>16. Have I ever unintentionally hurt or disappointed you?</label><textarea name="q16" placeholder="Optional — you can leave this blank."></textarea></div>
-  <div class="q"><label>17. What's one thing you wish I understood better?</label><textarea name="q17"></textarea></div>
-  <div class="game"><strong>Soft or Arm Length?</strong><p>Choose your answers — and explain any of them if you want.</p>
-   <div class="q"><label>Soft or Arm Length?</label><select name="game4a"><option></option><option>Soft</option><option>Arm Length</option></select></div>
-   <div class="q"><label>Hug or tease?</label><select name="game4b"><option></option><option>Hug</option><option>Tease</option></select></div>
-   <div class="q"><label>Mall day or university day?</label><select name="game4c"><option></option><option>Mall day</option><option>University day</option></select></div>
-   <div class="q"><label>Serious conversation or absolute nonsense?</label><select name="game4d"><option></option><option>Serious conversation</option><option>Absolute nonsense</option></select></div>
-   <div class="q"><label>Following Rule No. 1 or causing chaos?</label><select name="game4e"><option></option><option>Following Rule No. 1</option><option>Causing chaos</option></select></div>
+<section class="scene center" id="threshold">
+ <div class="frame"></div><div class="room">
+  <div class="eyebrow">Before you enter</div><h2>Some things are better<br><span class="gold">opened slowly.</span></h2>
+  <p class="lead">There are rooms to explore, memories to uncover, games to play and a few things I wanted you to know.</p>
+  <p>Go at your own pace. You don't have to answer anything you don't want to.</p>
+  <div class="actions"><button class="btn" onclick="go('hub')">Open the doors</button></div>
+ </div>
+</section>
+<section class="scene" id="hub">
+ <div class="room">
+  <div class="roomhead"><div class="eyebrow">Your little world</div><h2>Choose a door.</h2><p>Every room holds something different. Some things are hidden, too.</p></div>
+  <div class="roomgrid">
+   <button class="door" onclick="go('intro')"><span>✉️</span><b>A little note</b><small>Before the questions</small></button>
+   <button class="door" onclick="go('memories')"><span>📷</span><b>Memory museum</b><small>Tap a memory to open it</small></button>
+   <button class="door" onclick="startQuestions()"><span>🗝️</span><b>Six chapters</b><small>18 questions, one at a time</small></button>
+   <button class="door" onclick="go('arcade')"><span>🎮</span><b>The arcade</b><small>Little challenges</small></button>
+   <button class="door" onclick="go('sound')"><span>♫</span><b>Sound room</b><small>A song for the memories</small></button>
+   <button class="door" onclick="go('secrets')"><span>✨</span><b>Secret corner</b><small>Find the hidden things</small></button>
+   <button class="door" onclick="go('letter')"><span>💌</span><b>The last envelope</b><small>Open when you're ready</small></button>
+   <button class="door" onclick="go('send')"><span>♡</span><b>Send your answers</b><small>Finish your little journey</small></button>
   </div>
- </section>
- <section class="chapter"><small>Chapter 06</small><h2>Before the year ends</h2>
-  <div class="q"><label>18. If you could leave me with one message before we enter 2027, what would you say?</label><textarea name="q18"></textarea></div>
-  <div class="q"><label>One thing you'd like us to experience together in 2027?</label><textarea name="future"></textarea></div>
- </section>
- <section class="chapter"><small>Our little soundtrack</small><h2>A song for the memories</h2>
-  <p><strong>What Makes You Beautiful — One Direction</strong></p>
-  <p class="note">If you want, <a href="https://www.youtube.com/results?search_query=One+Direction+What+Makes+You+Beautiful+official" target="_blank" rel="noopener">open the song on YouTube</a>.</p>
-  <div class="q"><label>Does this song remind you of us?</label><select name="song"><option></option><option>Yes, absolutely</option><option>A little</option><option>Not really, but I like it</option><option>I have another song for us</option></select></div>
-  <div class="q"><label>If you have another song, tell me its title and why.</label><textarea name="otherSong"></textarea></div>
- </section>
- <section class="chapter"><small>A few moments I kept</small><h2>Our little timeline</h2>
-  <div class="timeline">
-   <div><strong>September 7, 2026</strong><br>Our first meeting. B.Arch auditorium, Table 6.</div>
-   <div><strong>October 30, 2026 · around 10–11</strong><br>That video call. You showed me your half saree, and I forgot what to say. You looked so beautiful.</div>
-   <div><strong>November 2026</strong><br>Our first side hug. The oversized sweatshirt memory.</div>
-   <div><strong>November 25, 2026</strong><br>Our first proper hug at Lumbini Park.</div>
-   <div><strong>December 13, 2026</strong><br>The legendary mall day. Practically every store. So many laughs.</div>
-  </div>
-  <div class="photo-placeholder">Your photos together will go here later ✨</div>
-  <p class="note">A photo corner is waiting for the pictures and captions I still want to add.</p>
- </section>
- <section class="letter"><h2>To my Crisilu ❤️</h2>
-  <p>Hey, Crisilu!</p>
-  <p>Sometimes I think about how unexpectedly you became such an important part of my life.</p>
-  <p>We met on September 7, at that B.Arch auditorium, Table 6. I never imagined that the girl sitting there would become someone who'd give me so many beautiful memories.</p>
-  <p>After meeting you, even ordinary days started feeling a little more special. The conversations, laughter, silly jokes, teasing and all those little moments slowly became some of my favourite parts of 2026.</p>
-  <p>I still remember our first side hug in November, you wearing that oversized sweatshirt. And then November 25 at Lumbini Park, when I took the first step for our proper hug. I'll always remember those moments.</p>
-  <p>And December 13! 😂 Our legendary mall day, roaming through practically every store, having so much fun and becoming even closer. I wish we could relive that day sometimes.</p>
-  <p>I genuinely wish you a beautiful life, good health and endless happiness. I hope you always smile, achieve everything you dream of and never forget how special you are.</p>
-  <p>I also hope we keep getting closer, make countless new memories and never lose the trust we've built.</p>
-  <p>I don't know what the future holds, but I know I love you, and a part of me will always hope you'll feel the same way someday.</p>
-  <p><strong>Nduku entha gaanam neeku nachakapoyina nen chestunnano teledu. Nachutundi antunnav, nijamo kaado teledu. Aina naathone untav, baaga chooskuntav. Anduke ra neetho undali ani korukunedi. Nuvvu naathone undali ani selfish ga undedi.</strong></p>
-  <p>And if I've ever said or done anything you didn't like, I'm genuinely sorry. Please always feel free to tell me. I want you to be comfortable being yourself around me.</p>
-  <p>Thank you for everything, Crisilu. For the memories, the laughs, the hugs and for simply being you.</p>
-  <p>I hope there's so much more waiting for us. More adventures, more silly moments, more hugs and more beautiful memories.</p>
-  <p><strong>I'm really, really glad I met you. And I'm glad it was you. ❤️</strong></p>
-  <p>With lots of love,<br><strong>Always yours.</strong></p>
- </section>
- <section class="chapter"><small>One last thing</small><h2>Send your answers</h2>
-  <p>Your answers will be sent to the person who made this little archive. You can leave anything blank. No pressure, okay? ❤️</p>
-  <div class="q"><label>Your name (so I know it's you)</label><input type="text" name="respondent" value="Crisilu" required></div>
-  <button class="btn" type="submit">Send my answers ❤️</button>
-  <p id="submitStatus" class="feedback" aria-live="polite"></p>
- </section>
- </form>
- <div class="footer">Made with care, for one very special person. · 2026</div>
-</main>
+  <div class="footer">You can return here whenever you like · made with care, 2026</div>
+ </div>
+</section>
+<section class="scene" id="intro"><div class="room"><button class="back" onclick="go('hub')">← All rooms</button><div class="eyebrow">A little note</div><h2>Hey, you. <span class="gold">❤️</span></h2><div class="card"><p style="font-family:'Playfair Display';font-size:1.35rem">I made this because ordinary moments sometimes become the ones we remember most.</p><p>This isn't a test, and there are no right answers. It's a collection of little things from our 2026 — some funny, some sweet, some a little silly.</p><p>Explore it however you want. Tap things. Get distracted. Laugh at the games. And please don't feel pressured to write something for every question.</p><p class="script" style="font-size:1.7rem;color:#84394a">I'm glad you're here.</p></div><div class="actions"><button class="btn" onclick="go('hub')">Explore the rooms</button></div></div></section>
+<section class="scene" id="memories"><div class="room"><button class="back" onclick="go('hub')">← All rooms</button><div class="eyebrow">Memory museum</div><h2>Little moments, <span class="gold">kept forever.</span></h2><p>Tap a Polaroid. Some pictures can be added later when they're ready.</p>
+ <div class="memorygrid">
+  <button class="polaroid" style="--tilt:-2deg" onclick="memory('sep')"><div class="pic">📍<br>Auditorium · Table 6</div><strong>The beginning</strong><small>September 7, 2026</small></button>
+  <button class="polaroid" style="--tilt:2deg" onclick="memory('oct')"><div class="pic">✨<br>Photo to be added</div><strong>The day you took my words away</strong><small>October 30 · around 10–11</small></button>
+  <button class="polaroid" style="--tilt:-1deg" onclick="memory('side')"><div class="pic">🫂<br>Oversized sweatshirt</div><strong>Our first side hug</strong><small>November 2026</small></button>
+  <button class="polaroid" style="--tilt:2deg" onclick="memory('hug')"><div class="pic">💛<br>Lumbini Park</div><strong>The proper hug</strong><small>November 25, 2026</small></button>
+  <button class="polaroid" style="--tilt:-2deg" onclick="memory('mall')"><div class="pic">🛍️<br>Mall day</div><strong>Every. Single. Store.</strong><small>December 13, 2026</small></button>
+  <button class="polaroid" style="--tilt:1deg" onclick="memory('future')"><div class="pic">🌱<br>Space for what's next</div><strong>To be continued…</strong><small>2027 and beyond</small></button>
+ </div><div class="memorydetail" id="memorydetail"></div>
+ <p class="script gold" style="font-size:1.5rem">Photos of you will have their own little gallery here.</p>
+ </div></section>
+<section class="scene" id="questions"><div class="room"><button class="back" onclick="go('hub')">← Leave question journey</button><div class="eyebrow" id="chapterLabel">Chapter 01</div><div class="progress"><i id="qprogress"></i></div><div class="questionbox"><div class="qnum" id="qnum">Question 01 of 18</div><div class="qtitle" id="qtitle"></div><div id="qinput"></div><div class="qfoot"><span id="qhint">Answer in your own way.</span><div><button class="btn ghost small" onclick="skipQ()">Skip</button><button class="btn small" onclick="nextQ()">Next →</button></div></div></div></div></section>
+<section class="scene" id="arcade"><div class="room"><button class="back" onclick="go('hub')">← All rooms</button><div class="eyebrow">The arcade</div><h2>Let's see what you remember. <span class="gold">😌</span></h2><div class="gameboard"><div class="eyebrow">Challenge 01</div><h3>The Table 6 test</h3><p>Where did our story begin?</p><div class="gamechoices"><button class="gamebtn" onclick="gameAnswer(this,false,'g1')">The cafeteria</button><button class="gamebtn" onclick="gameAnswer(this,true,'g1')">B.Arch auditorium — Table 6</button><button class="gamebtn" onclick="gameAnswer(this,false,'g1')">The library</button></div><div class="gamefeedback" id="g1"></div></div>
+ <div class="gameboard" style="margin-top:18px"><div class="eyebrow">Challenge 02</div><h3>Memory detective</h3><p>Which of these actually happened?</p><div class="gamechoices"><button class="gamebtn" onclick="gameAnswer(this,false,'g2')">We went skydiving together</button><button class="gamebtn" onclick="gameAnswer(this,true,'g2')">We visited practically every mall store</button><button class="gamebtn" onclick="gameAnswer(this,false,'g2')">We got lost in a forest</button></div><div class="gamefeedback" id="g2"></div></div>
+ <div class="gameboard" style="margin-top:18px"><div class="eyebrow">Challenge 03</div><h3>Friendship awards</h3><p>Pick a title that suits me best:</p><div class="gamechoices"><button class="gamebtn" onclick="award('CEO of overthinking')">CEO of overthinking</button><button class="gamebtn" onclick="award('Professional troublemaker')">Professional troublemaker</button><button class="gamebtn" onclick="award('Secret softie')">Secret softie</button><button class="gamebtn" onclick="award('Most likely to make me laugh')">Most likely to make me laugh</button></div><div class="gamefeedback" id="awardResult"></div></div>
+ </div></section>
+<section class="scene center" id="sound"><div class="room"><button class="back" onclick="go('hub')">← All rooms</button><div class="eyebrow">Our little soundtrack</div><h2>One song. <span class="gold">A thousand feelings.</span></h2><div class="vinyl" id="vinyl"></div><h3>What Makes You Beautiful</h3><p>One Direction</p><p class="note">Open the song through an authorized music service. The website won't autoplay copyrighted music.</p><div class="actions"><a class="btn" href="https://www.youtube.com/results?search_query=One+Direction+What+Makes+You+Beautiful+official" target="_blank" rel="noopener">Open the song ↗</a><button class="btn ghost" onclick="document.getElementById('vinyl').classList.toggle('spin')">Spin the record</button></div><div class="card" style="margin-top:25px;text-align:left"><label>Does this song remind you of us?</label><select class="answer" name="song" form="responseForm"><option></option><option>Yes, absolutely</option><option>A little</option><option>Not really, but I like it</option><option>I have another song for us</option></select><label>If you have another song, tell me its title and why.</label><textarea class="answer" name="otherSong" form="responseForm"></textarea></div></div></section>
+<section class="scene" id="secrets"><div class="room"><button class="back" onclick="go('hub')">← All rooms</button><div class="eyebrow">Secret corner</div><h2>Not everything is <span class="gold">in plain sight.</span></h2><p>Tap the little symbols to uncover the hidden notes.</p>
+ <div class="secret"><button onclick="reveal('rule')">📖</button><h3>Rulebook</h3><p id="rule" hidden>Rule No. 1: obey all rules and whatever they say. 😂</p></div>
+ <div class="secret"><button onclick="reveal('soft')">♡</button><h3>A tiny word</h3><p id="soft" hidden>Soft. Some words become their own little inside joke.</p></div>
+ <div class="secret"><button onclick="reveal('arm')">📏</button><h3>Measure carefully</h3><p id="arm" hidden>Arm length. You know exactly why this is here. 😭</p></div>
+ <div class="secret"><button onclick="reveal('msg')">✦</button><h3>One more thing</h3><p id="msg" hidden>Psst. I hope you know you're special. You made this year a little different.</p></div>
+ </div></section>
+<section class="scene" id="letter"><div class="room"><button class="back" onclick="go('hub')">← All rooms</button><div class="eyebrow">The last envelope</div><h2>Something I wanted you to read.</h2><p>Tap the seal when you're ready.</p><div class="envelope" id="env" onclick="openLetter()"><div class="seal">♥</div></div><div class="letterpaper" id="letterpaper">
+ <h2 style="color:#84394a">To my Crisilu ❤️</h2>
+ <p>Hey, Crisilu!</p><p>Sometimes I think about how unexpectedly you became such an important part of my life.</p>
+ <p>We met on September 7, at that B.Arch auditorium, Table 6. I never imagined that the girl sitting there would become someone who'd give me so many beautiful memories.</p>
+ <p>After meeting you, even ordinary days started feeling a little more special. The conversations, laughter, silly jokes, teasing and all those little moments slowly became some of my favourite parts of 2026.</p>
+ <p>I still remember our first side hug in November, you wearing that oversized sweatshirt. And then November 25 at Lumbini Park, when I took the first step for our proper hug. I'll always remember those moments.</p>
+ <p>And December 13! 😂 Our legendary mall day, roaming through practically every store, having so much fun and becoming even closer. I wish we could relive that day sometimes.</p>
+ <p>I genuinely wish you a beautiful life, good health and endless happiness. I hope you always smile, achieve everything you dream of and never forget how special you are.</p>
+ <p>I also hope we keep getting closer, make countless new memories and never lose the trust we've built.</p>
+ <p>I don't know what the future holds, but I know I love you, and a part of me will always hope you'll feel the same way someday.</p>
+ <p><b>Nduku entha gaanam neeku nachakapoyina nen chestunnano teledu. Nachutundi antunnav, nijamo kaado teledu. Aina naathone untav, baaga chooskuntav. Anduke ra neetho undali ani korukunedi. Nuvvu naathone undali ani selfish ga undedi.</b></p>
+ <p>And if I've ever said or done anything you didn't like, I'm genuinely sorry. Please always feel free to tell me. I want you to be comfortable being yourself around me.</p>
+ <p>Thank you for everything, Crisilu. For the memories, the laughs, the hugs and for simply being you.</p>
+ <p>I hope there's so much more waiting for us. More adventures, more silly moments, more hugs and more beautiful memories.</p>
+ <p><b>I'm really, really glad I met you. And I'm glad it was you. ❤️</b></p><p>With lots of love,<br><b>Always yours.</b></p>
+ </div></div></section>
+<section class="scene" id="send"><div class="room"><button class="back" onclick="go('hub')">← All rooms</button><div class="eyebrow">One last thing</div><h2>Leave a little piece of your thoughts.</h2><p>All questions are optional except your name. Your answers are sent to the person who made this archive.</p><form id="responseForm" class="questionbox">
+ <label>Your name</label><input class="answer" type="text" name="respondent" value="Crisilu" required>
+ <p class="note">Your answers from the question journey and soundtrack room will be included.</p>
+ <button class="btn" type="submit">Send my answers ❤️</button><p id="submitStatus" aria-live="polite"></p>
+ </form></div></section>
+<div class="dots" id="dots"></div>
 <script>
-const comfort=document.getElementById('comfort');comfort.addEventListener('input',()=>document.getElementById('comfortVal').textContent=comfort.value);
-document.querySelectorAll('input[name="game1"]').forEach(x=>x.addEventListener('change',()=>document.getElementById('g1').textContent=x.value==='Auditorium, Table 6'?'Correct! You remember. ❤️':'Nope — auditorium, Table 6!'));
-document.querySelectorAll('input[name="game2"]').forEach(x=>x.addEventListener('change',()=>document.getElementById('g2').textContent=x.value==='We visited every store at the mall'?'Correct 😂 December 13, legendary day!':'That one was definitely not in our memory archive 😂'));
-const form=document.getElementById('responseForm');
-form.addEventListener('submit',async e=>{
- e.preventDefault();const status=document.getElementById('submitStatus');const data=Object.fromEntries(new FormData(form).entries());
- data.submittedAt=new Date().toISOString();status.textContent='Sending your answers…';
- const endpoint='https://script.google.com/macros/s/AKfycbwAtHtBf7XcCaOgW4A8MyyPuFF3eyeARtJc96xHPqbu65gr4HQwHArR6KAgRlPcv2_6/exec';
- if(!endpoint){localStorage.setItem('crisilu_response_draft',JSON.stringify(data));status.textContent='This page is not connected to its response inbox yet. Your answers are saved on this device for now. Please tell the person who shared this page so they can connect the inbox.';return;}
- try{await fetch(endpoint,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(data)});status.textContent='Thank you, Crisilu. Your answers have been sent. ❤️';form.reset();}
- catch(err){localStorage.setItem('crisilu_response_draft',JSON.stringify(data));status.textContent='Could not send right now. Your answers are saved on this device; please try again later.';}
-});
+const ids=['entrance','threshold','hub','intro','memories','questions','arcade','sound','secrets','letter','send'];let current='entrance',qi=0,answers={};
+const questions=[
+['How it started','What was your first impression of me?','text'],
+['How it started','Did you expect us to become this close?','choice',['Absolutely not 😂','Maybe a little','I had a feeling',"Never expected this, but I'm glad it happened"]],
+['How it started',"What's something about me that surprised you?",'text'],
+['The memory lane',"What's your favourite memory of us?",'text'],
+['The memory lane','Which moment made you laugh the hardest?','text'],
+['The memory lane',"What's a small thing I did that you still remember?",'text'],
+['The memory lane','If you could relive one day or moment, which would it be?','text'],
+['Through your eyes','Describe me in three words.','text'],
+['Through your eyes',"What's my best quality?",'text'],
+['Through your eyes',"What's one thing I should improve about myself?",'text'],
+['Through your eyes',"What's something about myself that you think I don't realise?",'text'],
+['Our little connection','How would you describe our connection?','choice',['Partners in crime','Comfort person','Chaos duo','Unexpectedly important people',"Something I can't quite describe"]],
+['Our little connection','How comfortable do you feel being yourself around me?','range'],
+['Our little connection',"What would you miss most about having me around?",'text'],
+['Things left unsaid',"Is there something you've wanted to tell me but never did?",'text'],
+['Things left unsaid','Have I ever unintentionally hurt or disappointed you?','text'],
+['Things left unsaid',"What's one thing you wish I understood better?",'text'],
+['Before the year ends','If you could leave me with one message before we enter 2027, what would you say?','text']
+];
+function go(id){document.querySelectorAll('.scene').forEach(s=>s.classList.remove('active'));document.getElementById(id).classList.add('active');current=id;renderDots();window.scrollTo(0,0)}
+function renderDots(){let el=document.getElementById('dots');el.innerHTML=ids.map(x=>`<i class="dot ${x===current?'on':''}"></i>`).join('')}
+function startQuestions(){qi=0;go('questions');renderQ()}
+function renderQ(){let q=questions[qi];document.getElementById('chapterLabel').textContent='Chapter · '+q[0];document.getElementById('qnum').textContent=`Question ${String(qi+1).padStart(2,'0')} of 18`;document.getElementById('qtitle').textContent=q[1];document.getElementById('qprogress').style.width=((qi+1)/18*100)+'%';let area=document.getElementById('qinput');let name='q'+(qi+1);let saved=answers[name]||'';if(q[2]==='text')area.innerHTML=`<textarea class="answer" id="currentAnswer" placeholder="Write whatever comes to mind…">${escapeHtml(saved)}</textarea>`;else if(q[2]==='choice')area.innerHTML=`<div class="choices">${q[3].map(v=>`<label class="choice"><input type="radio" name="currentAnswer" value="${escapeAttr(v)}" ${saved===v?'checked':''}>${v}</label>`).join('')}</div>`;else area.innerHTML=`<input class="answer" id="currentAnswer" type="range" min="1" max="10" value="${saved||5}" oninput="document.getElementById('rangeValue').textContent=this.value"><p>Comfort level: <b id="rangeValue">${saved||5}</b>/10</p>`;document.getElementById('qhint').textContent=q[2]==='text'?'Take your time. There is no perfect answer.':'Choose what feels right.'}
+function saveQ(){let q=questions[qi],name='q'+(qi+1),v='';if(q[2]==='choice')v=document.querySelector('input[name=currentAnswer]:checked')?.value||'';else v=document.getElementById('currentAnswer')?.value||'';answers[name]=v}
+function nextQ(){saveQ();if(qi<17){qi++;renderQ()}else{go('hub');alert('You made it through all 18 questions. You can visit the other rooms or send your answers. ❤️')}}
+function skipQ(){answers['q'+(qi+1)]='';if(qi<17){qi++;renderQ()}else{go('hub')}}
+function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}function escapeAttr(s){return escapeHtml(s)}
+function memory(k){let data={sep:['September 7, 2026','The day our story began. B.Arch auditorium, Table 6, and the third seat to my left.'],oct:['October 30 · around 10–11','That video call. You showed me your half saree, and I swear, for a moment I forgot what to say. I was just sitting there with my mouth open, completely amazed. I felt so lucky that you chose to show me first. You looked so beautiful, and your cuteness was impossible to ignore. I wish you could see yourself through my eyes, even for a moment.'],side:['November 2026','Our first side hug. You initiated it, and I still remember that oversized sweatshirt.'],hug:['November 25, 2026','Our first proper hug at Lumbini Park. I took the first step, and it became one of those moments I want to keep.'],mall:['December 13, 2026','Our legendary mall day. We visited practically every store, had so much fun and somehow became even closer.'],future:['To be continued…','There are still so many little things waiting to become memories.']};let d=data[k];let el=document.getElementById('memorydetail');el.innerHTML=`<b>${d[0]}</b><p>${d[1]}</p>`;el.classList.add('show')}
+function gameAnswer(btn,ok,id){document.getElementById(id).textContent=ok?'Correct! You remembered. ❤️':'Nope — check the memory archive again. 😂';}
+function award(v){document.getElementById('awardResult').textContent='Officially nominated: '+v+' 🏆'}
+function reveal(id){let el=document.getElementById(id);el.hidden=!el.hidden}
+function openLetter(){document.getElementById('env').classList.add('open');document.getElementById('letterpaper').classList.add('show')}
+let musicOn=false;function toggleMusic(){musicOn=!musicOn;document.getElementById('musicBtn').textContent=musicOn?'♫ Music ready':'♫ Music off';if(musicOn)alert('Music can be played from the Sound Room using the song link. Browser autoplay is disabled for visitors.')}
+document.getElementById('responseForm').addEventListener('submit',async e=>{e.preventDefault();let data={...answers,...Object.fromEntries(new FormData(e.target).entries()),submittedAt:new Date().toISOString()};let status=document.getElementById('submitStatus');let endpoint='https://script.google.com/macros/s/AKfycbwAtHtBf7XcCaOgW4A8MyyPuFF3eyeARtJc96xHPqbu65gr4HQwHArR6KAgRlPcv2_6/exec';status.textContent='Sending your answers…';try{await fetch(endpoint,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(data)});status.textContent='Thank you, Crisilu. Your answers have been sent. ❤️'}catch(err){localStorage.setItem('crisilu_response_draft',JSON.stringify(data));status.textContent='Could not send right now. Your answers are saved on this device; please try again later.'}});
+renderDots();
 </script>
 </body></html>
