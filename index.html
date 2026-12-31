@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#18382d">
+<title>The Little Things We Became — for Crisilu</title>
+<style>
+:root{--forest:#18382d;--forest2:#244b3c;--cream:#f5efdf;--paper:#fffaf0;--red:#8f3445;--gold:#c6a45b;--ink:#292923;--muted:#777367}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Arial,sans-serif;line-height:1.6}button,input,textarea,select{font:inherit}button{cursor:pointer}
+.serif,h1,h2,h3{font-family:Georgia,serif;font-weight:400}
+.hero{min-height:100svh;background:radial-gradient(ellipse at 50% 20%,#315846,var(--forest) 65%);color:var(--cream);display:flex;align-items:center;justify-content:center;text-align:center;padding:32px 22px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:14px;border:1px solid #c6a45b55;pointer-events:none}
+.hero-inner{max-width:720px;position:relative}.eyebrow{letter-spacing:.22em;text-transform:uppercase;font-size:.72rem;color:#d9bd7c}.hero h1{font-size:clamp(2.8rem,12vw,5.7rem);line-height:1.02;margin:22px 0}.hero p{color:#e9e0ca}.gold{color:var(--gold)}.btn{border:1px solid var(--gold);background:var(--gold);color:#1d2c24;padding:12px 20px;border-radius:2px;font-weight:700;margin:8px 5px}.btn.ghost{background:transparent;color:var(--cream)}.wrap{width:min(820px,100%);margin:auto;padding:30px 20px 70px}.intro{font-family:Georgia,serif;font-size:1.25rem;text-align:center;margin:12px auto 42px;max-width:650px}.chapter{background:var(--paper);padding:24px 20px;margin:22px 0;border:1px solid #dfd4bc;box-shadow:0 8px 24px #392b160b}.chapter small{color:var(--red);letter-spacing:.16em;text-transform:uppercase}.chapter h2{font-size:2rem;margin:4px 0 18px;color:var(--forest)}.q{padding:15px 0;border-top:1px solid #e7dfcf}.q:first-of-type{border-top:0}.q label{display:block;font-weight:600;margin-bottom:8px}.q input[type=text],.q textarea,.q select{width:100%;padding:12px;border:1px solid #d4c9b4;background:#fffdf8;border-radius:2px}.q textarea{min-height:90px;resize:vertical}.options{display:grid;gap:8px}.options label{font-weight:400;display:flex;gap:9px;align-items:flex-start}.note{font-size:.88rem;color:var(--muted)}.memory{background:#eee3cc;padding:18px;margin:16px 0;transform:rotate(-.4deg)}.memory strong{color:var(--red)}.photo-placeholder{height:190px;background:linear-gradient(135deg,#d9c9a8,#eee5d3);display:grid;place-items:center;color:#71634b;border:7px solid white;box-shadow:0 3px 12px #0001;margin-bottom:10px;text-align:center;padding:12px}.timeline{border-left:1px solid var(--gold);margin:18px 0 18px 8px;padding-left:20px}.timeline div{margin:18px 0;position:relative}.timeline div:before{content:"";position:absolute;left:-25px;top:8px;width:9px;height:9px;border-radius:50%;background:var(--red)}.letter{background:var(--forest);color:var(--cream);padding:28px 22px;margin-top:28px}.letter h2{color:var(--gold)}.letter p{margin:0 0 14px}.footer{text-align:center;color:var(--muted);font-size:.8rem;padding:30px 0}.hidden{display:none!important}.pill{display:inline-block;border:1px solid #cdbf9e;border-radius:30px;padding:5px 12px;margin:4px;font-size:.9rem}.game{background:#f1e8d6;padding:18px;margin:16px 0}.feedback{font-weight:700;color:var(--forest);min-height:24px}.topline{height:4px;background:var(--gold);width:100%}
+@media(min-width:650px){.chapter{padding:32px 38px}.wrap{padding-top:48px}}
+</style>
+</head>
+<body>
+<section class="hero">
+ <div class="hero-inner">
+  <div class="eyebrow">An archive made for Crisilu · 2026</div>
+  <h1>The Little<br><span class="gold">Things</span> We Became</h1>
+  <p>Somewhere in a university. B.Arch. Auditorium. Table 6. The third seat to my left.</p>
+  <p>I didn't know it then, but someone sitting there would become one of my favourite parts of 2026.</p>
+  <button class="btn" onclick="document.getElementById('world').scrollIntoView({behavior:'smooth'})">Enter our little world →</button>
+ </div>
+</section>
+<main id="world" class="wrap">
+ <p class="intro">A little collection of questions, memories, silly things and moments I never want to forget. Take your time. Skip anything you don't feel like answering. ❤️</p>
+ <div class="memory"><strong>A tiny note before we begin</strong><br>This is made for you, Crisilu. Your answers will be sent to me when you submit them. Nothing is anonymous, and you can skip any question.</div>
+ <form id="responseForm">
+ <section class="chapter"><small>Chapter 01</small><h2>How it started</h2>
+  <div class="q"><label>1. What was your first impression of me?</label><textarea name="q1" placeholder="Tell me honestly..."></textarea></div>
+  <div class="q"><label>2. Did you expect us to become this close?</label><div class="options"><label><input type="radio" name="q2" value="Absolutely not 😂"> Absolutely not 😂</label><label><input type="radio" name="q2" value="Maybe a little"> Maybe a little</label><label><input type="radio" name="q2" value="I had a feeling"> I had a feeling</label><label><input type="radio" name="q2" value="Never expected this, but I'm glad it happened"> Never expected this, but I'm glad it happened</label></div></div>
+  <div class="q"><label>3. What's something about me that surprised you?</label><textarea name="q3"></textarea></div>
+  <div class="game"><strong>The Table 6 test</strong><p>Where did our story begin?</p><div class="options"><label><input type="radio" name="game1" value="Cafeteria"> Cafeteria</label><label><input type="radio" name="game1" value="Auditorium, Table 6"> Auditorium, Table 6</label><label><input type="radio" name="game1" value="Library"> Library</label></div><p class="feedback" id="g1"></p></div>
+ </section>
+ <section class="chapter"><small>Chapter 02</small><h2>The memory lane</h2>
+  <div class="q"><label>4. What's your favourite memory of us?</label><textarea name="q4"></textarea></div>
+  <div class="q"><label>5. Which moment made you laugh the hardest?</label><textarea name="q5"></textarea></div>
+  <div class="q"><label>6. What's a small thing I did that you still remember?</label><textarea name="q6"></textarea></div>
+  <div class="q"><label>7. If you could relive one day or moment, which would it be?</label><textarea name="q7"></textarea></div>
+  <div class="game"><strong>Memory detective</strong><p>Which one is a real memory?</p><div class="options"><label><input type="radio" name="game2" value="We visited every store at the mall"> We visited every store at the mall</label><label><input type="radio" name="game2" value="We went skydiving"> We went skydiving</label><label><input type="radio" name="game2" value="We got lost in a forest"> We got lost in a forest</label></div><p class="feedback" id="g2"></p></div>
+ </section>
+ <section class="chapter"><small>Chapter 03</small><h2>Through your eyes</h2>
+  <div class="q"><label>8. Describe me in three words.</label><input name="q8" type="text"></div>
+  <div class="q"><label>9. What's my best quality?</label><textarea name="q9"></textarea></div>
+  <div class="q"><label>10. What's one thing I should improve about myself?</label><textarea name="q10"></textarea></div>
+  <div class="q"><label>11. What's something about myself that you think I don't realise?</label><textarea name="q11"></textarea></div>
+ </section>
+ <section class="chapter"><small>Chapter 04</small><h2>Our little connection</h2>
+  <div class="q"><label>12. How would you describe our connection?</label><div class="options"><label><input type="radio" name="q12" value="Partners in crime"> Partners in crime</label><label><input type="radio" name="q12" value="Comfort person"> Comfort person</label><label><input type="radio" name="q12" value="Chaos duo"> Chaos duo</label><label><input type="radio" name="q12" value="Unexpectedly important people"> Unexpectedly important people</label><label><input type="radio" name="q12" value="Something I can't quite describe"> Something I can't quite describe</label></div></div>
+  <div class="q"><label>13. How comfortable do you feel being yourself around me? <span id="comfortVal">5</span>/10</label><input type="range" min="1" max="10" value="5" name="q13" id="comfort" style="width:100%"></div>
+  <div class="q"><label>14. What would you miss most about having me around?</label><textarea name="q14"></textarea></div>
+  <div class="game"><strong>Friendship awards</strong><p>Pick one title that fits me best:</p><select name="game3"><option value="">Choose one</option><option>CEO of overthinking</option><option>Professional troublemaker</option><option>Human sunshine</option><option>Most dramatic person alive</option><option>Best listener</option><option>Secret softie</option><option>Most unpredictable</option><option>Most likely to make me laugh</option></select></div>
+ </section>
+ <section class="chapter"><small>Chapter 05</small><h2>Things left unsaid</h2><p class="note">Only answer what you're comfortable sharing. Skipping is completely okay.</p>
+  <div class="q"><label>15. Is there something you've wanted to tell me but never did?</label><textarea name="q15"></textarea></div>
+  <div class="q"><label>16. Have I ever unintentionally hurt or disappointed you?</label><textarea name="q16" placeholder="Optional — you can leave this blank."></textarea></div>
+  <div class="q"><label>17. What's one thing you wish I understood better?</label><textarea name="q17"></textarea></div>
+  <div class="game"><strong>Soft or Arm Length?</strong><p>Choose your answers — and explain any of them if you want.</p>
+   <div class="q"><label>Soft or Arm Length?</label><select name="game4a"><option></option><option>Soft</option><option>Arm Length</option></select></div>
+   <div class="q"><label>Hug or tease?</label><select name="game4b"><option></option><option>Hug</option><option>Tease</option></select></div>
+   <div class="q"><label>Mall day or university day?</label><select name="game4c"><option></option><option>Mall day</option><option>University day</option></select></div>
+   <div class="q"><label>Serious conversation or absolute nonsense?</label><select name="game4d"><option></option><option>Serious conversation</option><option>Absolute nonsense</option></select></div>
+   <div class="q"><label>Following Rule No. 1 or causing chaos?</label><select name="game4e"><option></option><option>Following Rule No. 1</option><option>Causing chaos</option></select></div>
+  </div>
+ </section>
+ <section class="chapter"><small>Chapter 06</small><h2>Before the year ends</h2>
+  <div class="q"><label>18. If you could leave me with one message before we enter 2027, what would you say?</label><textarea name="q18"></textarea></div>
+  <div class="q"><label>One thing you'd like us to experience together in 2027?</label><textarea name="future"></textarea></div>
+ </section>
+ <section class="chapter"><small>Our little soundtrack</small><h2>A song for the memories</h2>
+  <p><strong>What Makes You Beautiful — One Direction</strong></p>
+  <p class="note">If you want, <a href="https://www.youtube.com/results?search_query=One+Direction+What+Makes+You+Beautiful+official" target="_blank" rel="noopener">open the song on YouTube</a>.</p>
+  <div class="q"><label>Does this song remind you of us?</label><select name="song"><option></option><option>Yes, absolutely</option><option>A little</option><option>Not really, but I like it</option><option>I have another song for us</option></select></div>
+  <div class="q"><label>If you have another song, tell me its title and why.</label><textarea name="otherSong"></textarea></div>
+ </section>
+ <section class="chapter"><small>A few moments I kept</small><h2>Our little timeline</h2>
+  <div class="timeline">
+   <div><strong>September 7, 2026</strong><br>Our first meeting. B.Arch auditorium, Table 6.</div>
+   <div><strong>October 30, 2026 · around 10–11</strong><br>That video call. You showed me your half saree, and I forgot what to say. You looked so beautiful.</div>
+   <div><strong>November 2026</strong><br>Our first side hug. The oversized sweatshirt memory.</div>
+   <div><strong>November 25, 2026</strong><br>Our first proper hug at Lumbini Park.</div>
+   <div><strong>December 13, 2026</strong><br>The legendary mall day. Practically every store. So many laughs.</div>
+  </div>
+  <div class="photo-placeholder">Your photos together will go here later ✨</div>
+  <p class="note">A photo corner is waiting for the pictures and captions I still want to add.</p>
+ </section>
+ <section class="letter"><h2>To my Crisilu ❤️</h2>
+  <p>Hey, Crisilu!</p>
+  <p>Sometimes I think about how unexpectedly you became such an important part of my life.</p>
+  <p>We met on September 7, at that B.Arch auditorium, Table 6. I never imagined that the girl sitting there would become someone who'd give me so many beautiful memories.</p>
+  <p>After meeting you, even ordinary days started feeling a little more special. The conversations, laughter, silly jokes, teasing and all those little moments slowly became some of my favourite parts of 2026.</p>
+  <p>I still remember our first side hug in November, you wearing that oversized sweatshirt. And then November 25 at Lumbini Park, when I took the first step for our proper hug. I'll always remember those moments.</p>
+  <p>And December 13! 😂 Our legendary mall day, roaming through practically every store, having so much fun and becoming even closer. I wish we could relive that day sometimes.</p>
+  <p>I genuinely wish you a beautiful life, good health and endless happiness. I hope you always smile, achieve everything you dream of and never forget how special you are.</p>
+  <p>I also hope we keep getting closer, make countless new memories and never lose the trust we've built.</p>
+  <p>I don't know what the future holds, but I know I love you, and a part of me will always hope you'll feel the same way someday.</p>
+  <p><strong>Nduku entha gaanam neeku nachakapoyina nen chestunnano teledu. Nachutundi antunnav, nijamo kaado teledu. Aina naathone untav, baaga chooskuntav. Anduke ra neetho undali ani korukunedi. Nuvvu naathone undali ani selfish ga undedi.</strong></p>
+  <p>And if I've ever said or done anything you didn't like, I'm genuinely sorry. Please always feel free to tell me. I want you to be comfortable being yourself around me.</p>
+  <p>Thank you for everything, Crisilu. For the memories, the laughs, the hugs and for simply being you.</p>
+  <p>I hope there's so much more waiting for us. More adventures, more silly moments, more hugs and more beautiful memories.</p>
+  <p><strong>I'm really, really glad I met you. And I'm glad it was you. ❤️</strong></p>
+  <p>With lots of love,<br><strong>Always yours.</strong></p>
+ </section>
+ <section class="chapter"><small>One last thing</small><h2>Send your answers</h2>
+  <p>Your answers will be sent to the person who made this little archive. You can leave anything blank. No pressure, okay? ❤️</p>
+  <div class="q"><label>Your name (so I know it's you)</label><input type="text" name="respondent" value="Crisilu" required></div>
+  <button class="btn" type="submit">Send my answers ❤️</button>
+  <p id="submitStatus" class="feedback" aria-live="polite"></p>
+ </section>
+ </form>
+ <div class="footer">Made with care, for one very special person. · 2026</div>
+</main>
+<script>
+const comfort=document.getElementById('comfort');comfort.addEventListener('input',()=>document.getElementById('comfortVal').textContent=comfort.value);
+document.querySelectorAll('input[name="game1"]').forEach(x=>x.addEventListener('change',()=>document.getElementById('g1').textContent=x.value==='Auditorium, Table 6'?'Correct! You remember. ❤️':'Nope — auditorium, Table 6!'));
+document.querySelectorAll('input[name="game2"]').forEach(x=>x.addEventListener('change',()=>document.getElementById('g2').textContent=x.value==='We visited every store at the mall'?'Correct 😂 December 13, legendary day!':'That one was definitely not in our memory archive 😂'));
+const form=document.getElementById('responseForm');
+form.addEventListener('submit',async e=>{
+ e.preventDefault();const status=document.getElementById('submitStatus');const data=Object.fromEntries(new FormData(form).entries());
+ data.submittedAt=new Date().toISOString();status.textContent='Sending your answers…';
+ const endpoint=window.RESPONSE_ENDPOINT||'';
+ if(!endpoint){localStorage.setItem('crisilu_response_draft',JSON.stringify(data));status.textContent='This page is not connected to its response inbox yet. Your answers are saved on this device for now. Please tell the person who shared this page so they can connect the inbox.';return;}
+ try{await fetch(endpoint,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(data)});status.textContent='Thank you, Crisilu. Your answers have been sent. ❤️';form.reset();}
+ catch(err){localStorage.setItem('crisilu_response_draft',JSON.stringify(data));status.textContent='Could not send right now. Your answers are saved on this device; please try again later.';}
+});
+</script>
+</body></html>
